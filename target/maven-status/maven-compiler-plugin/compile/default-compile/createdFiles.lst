@@ -1,0 +1,12 @@
+com\ecommerce\dao\ProductDAO.class
+com\ecommerce\model\Product.class
+com\ecommerce\servlet\LogoutServlet.class
+com\ecommerce\dao\UserDAO.class
+com\ecommerce\model\CartItem.class
+com\ecommerce\dao\CartDAO.class
+com\ecommerce\servlet\RegisterServlet.class
+com\ecommerce\util\DatabaseConnection.class
+com\ecommerce\servlet\CartServlet.class
+com\ecommerce\servlet\ProductServlet.class
+com\ecommerce\model\User.class
+com\ecommerce\servlet\LoginServlet.class
